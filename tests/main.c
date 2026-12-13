@@ -1,3 +1,4 @@
+#include <limits.h>
 #include <stdio.h>
 #include "../main.h"
 
@@ -10,8 +11,8 @@ int main(void)
 {
 	int a, b;
 
-	a = _printf("Char:[%c] String:[%s] Percent:[%%]\n", 'H', "Holberton");
-	b = printf("Char:[%c] String:[%s] Percent:[%%]\n", 'H', "Holberton");
+	a = _printf("[%d, %i, %d, %d, %d]\n", 0, -762534, 1024, INT_MAX, INT_MIN);
+	b = printf("[%d, %i, %d, %d, %d]\n", 0, -762534, 1024, INT_MAX, INT_MIN);
 	printf("Length:[%d, %d]\n", a, b);
 	return (0);
 }

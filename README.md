@@ -8,7 +8,7 @@ gcc -Wall -Werror -Wextra -pedantic -std=gnu89 -Wno-format *.c
 ```
 
 ## Supported specifiers
-`%c`, `%s`, `%%`
+`%c`, `%s`, `%%`, `%d`, `%i`
 
 ## Files
 | File | Description |
@@ -16,3 +16,4 @@ gcc -Wall -Werror -Wextra -pedantic -std=gnu89 -Wno-format *.c
 | `main.h` | Prototypes and struct |
 | `_printf.c` | Format parsing and `_printf` |
 | `handlers.c` | Output functions |
+| `numbers.c` | Integer output (`%d`, `%i`) |
